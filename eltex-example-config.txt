@@ -1,0 +1,11 @@
+! Учебный фрагмент конфигурации Eltex MES1428
+interface gigabitethernet 1/0/2
+ switchport mode access
+ switchport access vlan 10
+ switchport protected
+exit
+interface gigabitethernet 1/0/3
+ switchport mode access
+ switchport access vlan 10
+ switchport protected
+exit

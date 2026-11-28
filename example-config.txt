@@ -1,0 +1,15 @@
+! Учебный фрагмент конфигурации без данных реальной сети
+interface FastEthernet0/2
+ switchport mode access
+ switchport access vlan 100
+ switchport protected
+!
+interface FastEthernet0/3
+ switchport mode access
+ switchport access vlan 100
+ switchport protected
+!
+interface FastEthernet0/4
+ switchport mode access
+ switchport access vlan 100
+!
